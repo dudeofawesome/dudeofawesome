@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+`ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGD3VYzXLFPEC25hK7o5+NrV9cvNlyV7Y93UyAQospbw`
+
 <!--
 **dudeofawesome/dudeofawesome** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
